@@ -1,4 +1,6 @@
 import express from "express";
+import { doorRoutes } from "./routes/doorRoutes";
+import { meRoutes } from "./routes/meRoutes";
 import { userRoutes } from "./routes/userRoutes";
 
 export const app = express();
@@ -10,3 +12,5 @@ app.get("/health", (_request, response) => {
 });
 
 app.use(userRoutes);
+app.use(meRoutes);
+app.use(doorRoutes);
